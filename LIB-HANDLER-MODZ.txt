@@ -1,0 +1,26 @@
+{
+  "menu_title": "SYSTEM SELECT",
+  "systems": [
+    {
+      "name": "ZENITH MODZ",
+      "status": "SAFE",
+      "lib_name": "libZenithHax.so",
+      "download_url": "https://kianix.x10.mx/Farlight/libZenithHax.so", 
+      "game_activity": "com.tencent.tmgp.cod.CODMainActivity"
+    },
+    {
+      "name": "SHISUI MODZ",
+      "status": "SAFE",
+      "lib_name": "libShisui.so",
+      "download_url": "https://kianix.x10.mx/Farlight/libShisui.so", 
+      "game_activity": "com.tencent.tmgp.cod.CODMainActivity"
+    },
+    {
+      "name": "DAIRY MILK",
+      "status": "ONLINE",
+      "lib_name": "libDAIRYMILK.so",
+      "download_url": "https://tojipanel.x10.mx/Farlight/libDAIRYMILK.so", 
+      "game_activity": "com.tencent.tmgp.cod.CODMainActivity"
+    }
+  ]
+}
